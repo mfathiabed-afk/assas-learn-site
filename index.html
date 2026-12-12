@@ -20,7 +20,7 @@ section{padding:78px 0}.section-head{text-align:center;max-width:760px;margin:0 
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.shot{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:0 8px 25px rgba(17,62,111,.05)}.shot img{width:100%;height:330px;object-fit:contain;object-position:top;border-radius:10px;background:#edf4fb}.shot p{font-size:13px;font-weight:750;color:var(--navy);margin:10px 4px 2px}
 .use-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.use-item{display:flex;gap:15px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}.num{flex:0 0 35px;height:35px;border-radius:10px;background:#e9f5ff;color:var(--blue);display:grid;place-items:center;font-weight:850}.use-item h3{margin:0 0 5px;color:var(--navy);font-size:16px}.use-item p{margin:0;color:var(--muted);font-size:13px}
 .note{font-size:12px;color:#718399;margin-top:20px}.cta{background:linear-gradient(110deg,#082f6d,#087bca);color:#fff;text-align:center;padding:58px 20px}.cta h2{font-size:clamp(27px,4vw,39px);margin:0 0 10px}.cta p{color:#dcecff;margin:0 auto 23px;max-width:650px}.cta .btn{background:#fff;color:var(--navy)}
-footer{padding:30px 0 18px;background:#07343a;color:#c5d5e9;font-size:14px}.foot{display:grid;grid-template-columns:1.7fr .8fr .8fr;gap:55px;padding:35px 0 30px;border-bottom:1px solid rgba(255,255,255,.14)}.foot-col h3{font-size:19px;color:#fff;margin:0 0 18px;font-weight:800}.foot-col p{font-size:14px;line-height:1.9;color:#c5d5e9;margin:0 0 14px;max-width:560px}.foot-col a{display:block;color:#c5d5e9;text-decoration:none;font-size:14px;margin:0 0 12px}.foot-col a:hover{color:#fff;text-decoration:underline}.foot-bottom{padding:18px 0 5px;color:#9fb4cc;font-size:12px}.foot-bottom a{color:#c5d5e9;text-decoration:none}@media(max-width:700px){.foot{grid-template-columns:1fr;gap:24px;padding:30px 0 22px}.foot-col h3{margin-bottom:10px}}
+footer{background:#062f37;color:#c1d7d6;padding:45px 0 25px;font-size:14px}.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.foot-brand{font-size:22px;font-weight:800;color:#fff}.foot-grid p{font-size:12px;color:#aac4c2;max-width:400px}.foot-grid h4{color:#fff;margin:0 0 10px}.foot-grid a{display:block;color:#c1d7d6;text-decoration:none;font-size:12px;margin:6px 0}.foot-grid a:hover{color:#fff;text-decoration:underline}.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:28px;padding-top:18px;font-size:11px;color:#9bb9b7}@media(max-width:700px){.foot-grid{grid-template-columns:1fr;gap:24px}}@media(max-width:700px){.foot{grid-template-columns:1fr;gap:24px;padding:30px 0 22px}.foot-col h3{margin-bottom:10px}}
 html[dir=rtl] body{text-align:right}html[dir=rtl] .links{direction:rtl}html[dir=rtl] .metric{border-right:0;border-left:1px solid var(--line)}html[dir=rtl] .metric:last-child{border:0}html[dir=rtl] .hero-art{direction:ltr}html[dir=rtl] .check{direction:rtl}
 .en,.ar{display:none}html[lang=en] .en{display:block}html[lang=ar] .ar{display:block}span.en,span.ar{display:inline}html[lang=en] span.ar{display:none}html[lang=ar] span.en{display:none}
 @media(max-width:900px){.links{display:none}.hero-grid,.band-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.hero-buttons{justify-content:center}.features{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}}
@@ -77,30 +77,20 @@ html[dir=rtl] body{text-align:right}html[dir=rtl] .links{direction:rtl}html[dir=
 </div></div></section>
 <section class="cta"><div class="wrap"><h2 class="en">Explore technology with AssasTech Learn</h2><h2 class="ar">استكشف عالم التقنية مع AssasTech Learn</h2><p class="en">Get the app and keep a practical technology reference and IT tools within reach.</p><p class="ar">حمّل التطبيق واحتفظ بمرجع تقني عملي وأدوات IT في متناول يدك.</p><a class="btn" href="https://play.google.com/store/apps/details?id=net.assastech.learn&hl=en" target="_blank" rel="noopener">Google Play ↗</a></div></section>
 </main>
-<footer>
-<div class="wrap foot">
-  <div class="foot-col">
-    <h3>AssasTech Learn</h3>
-    <p class="en">A bilingual general technology information platform with practical IT references, interactive visual tools, technology comparisons and an offline-first experience. By AssasTech ITS.</p>
-    <p class="ar" dir="rtl">منصة معلومات تقنية عامة ثنائية اللغة، تضم مراجع تقنية عملية وأدوات تفاعلية ومقارنات تقنية، مع تجربة تعمل دون اتصال بالإنترنت. مقدمة من AssasTech ITS.</p>
-    <a href="mailto:info@assastech.net">info@assastech.net</a>
-  </div>
-  <div class="foot-col">
-    <h3 class="en">Useful links</h3><h3 class="ar">روابط مفيدة</h3>
-    <a href="info.html#privacy"><span class="en">Privacy Policy</span><span class="ar">سياسة الخصوصية</span></a>
-    <a href="info.html#terms"><span class="en">Terms &amp; Conditions</span><span class="ar">الشروط والأحكام</span></a>
-    <a href="info.html#guide"><span class="en">How to Use</span><span class="ar">كيفية الاستخدام</span></a>
-    <a href="info.html#contact"><span class="en">Contact &amp; Support</span><span class="ar">التواصل والدعم</span></a>
-  </div>
-  <div class="foot-col">
-    <h3>AssasTech ITS</h3>
-    <a href="https://assastech.net/" target="_blank" rel="noopener">assastech.net</a>
-    <a href="https://assastech.net/" target="_blank" rel="noopener"><span class="en">Company Privacy Policy</span><span class="ar">سياسة خصوصية الشركة</span></a>
-    <a href="https://play.google.com/store/apps/details?id=net.assastech.learn&amp;hl=en" target="_blank" rel="noopener">Google Play</a>
-  </div>
-</div>
-<div class="wrap foot-bottom">© 2026 Assas Tech ITS - F.Z.E. <span class="en">All rights reserved.</span><span class="ar">جميع الحقوق محفوظة.</span></div>
-</footer>
+<footer><div class="wrap"><div class="foot-grid">
+<div><div class="foot-brand">AssasTech Learn</div>
+<p><span class="en">A bilingual general technology information platform with practical IT references, interactive tools and an offline-first experience. By AssasTech ITS.</span><span class="ar">منصة معلومات تقنية عامة ثنائية اللغة، تضم مراجع تقنية عملية وأدوات تفاعلية وتجربة تعمل دون اتصال بالإنترنت. من AssasTech ITS.</span></p>
+<a href="mailto:info@assastech.net">info@assastech.net</a></div>
+<div><h4><span class="ar">روابط مهمة</span><span class="en">Useful links</span></h4>
+<a href="info.html#privacy"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
+<a href="info.html#terms"><span class="ar">الشروط والأحكام</span><span class="en">Terms &amp; Conditions</span></a>
+<a href="info.html#guide"><span class="ar">كيفية الاستخدام</span><span class="en">How to Use</span></a>
+<a href="info.html#contact"><span class="ar">التواصل والدعم</span><span class="en">Contact &amp; Support</span></a></div>
+<div><h4>AssasTech ITS</h4>
+<a href="https://assastech.net/" target="_blank" rel="noopener">assastech.net</a>
+<a href="https://privacy.assastech.net/" target="_blank" rel="noopener"><span class="ar">سياسة خصوصية الشركة</span><span class="en">Company Privacy Policy</span></a>
+<a href="https://play.google.com/store/apps/details?id=net.assastech.learn&amp;hl=en" target="_blank" rel="noopener">Google Play</a></div>
+</div><div class="copyright">© 2026 AssasTech ITS · AssasTech Learn. <span class="ar">جميع الحقوق محفوظة.</span><span class="en">All rights reserved.</span></div></div></footer>
 <script>
 (function(){
  const root=document.documentElement,btn=document.getElementById('langToggle');
