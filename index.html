@@ -26,11 +26,12 @@ html[dir=rtl] body{text-align:right}html[dir=rtl] .links{direction:rtl}html[dir=
 @media(max-width:900px){.links{display:none}.hero-grid,.band-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.hero-buttons{justify-content:center}.features{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.brand img{width:38px;height:38px}.actions .btn{display:none}.hero{padding:60px 0 65px}.hero-grid{gap:25px}.hero-art{min-height:270px}.device{width:155px;height:290px}.float-card.one{left:4px;top:22px}.float-card.two{right:2px;bottom:20px}.metric-grid{grid-template-columns:repeat(2,1fr);gap:18px}.metric:nth-child(2){border:0}.metric:nth-child(3){border-right:0}.features,.use-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.shot{padding:8px}.shot img{height:250px}.checklist{grid-template-columns:1fr}section{padding:58px 0}.foot{justify-content:center;text-align:center}}
 </style>
-<link rel="stylesheet" href="assastech-design-system.css?v=20261217-nav1">
+<link rel="stylesheet" href="assastech-design-system.css?v=20261217-menu1">
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home"><img src="https://img1.wsimg.com/isteam/ip/a4b2c184-5dcf-40c7-8a55-06ea0c9f9f53/AssasTech%20Learn.png/:/rs=w:192,cg:true,m" alt="AssasTech Learn"><span>ASSASTECH LEARN</span></a>
+<button class="at-mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="toggleMobileMenu(this)"><span class="at-menu-icon" aria-hidden="true">☰</span></button>
 <nav class="links"><a href="https://assastech.net/" target="_blank" rel="noopener">AssasTech ITS</a><a href="#features"><span class="en">Features</span><span class="ar">المميزات</span></a><a href="#encyclopedia"><span class="en">Encyclopedia</span><span class="ar">الموسوعة</span></a><a href="#tools"><span class="en">IT Tools</span><span class="ar">الأدوات التقنية</span></a><a href="#screens"><span class="en">App Preview</span><span class="ar">صور التطبيق</span></a></nav>
 <div class="actions"><button class="lang" id="langToggle">العربية</button><a class="btn primary" href="https://play.google.com/store/apps/details?id=net.assastech.learn&hl=en" target="_blank" rel="noopener">Google Play ↗</a></div>
 </div></header>
@@ -108,4 +109,28 @@ html[dir=rtl] body{text-align:right}html[dir=rtl] .links{direction:rtl}html[dir=
  setLang(saved);
 })();
 </script>
+
+<script>
+function toggleMobileMenu(button) {
+  const header = button.closest('header');
+  if (!header) return;
+  const isOpen = header.classList.toggle('mobile-menu-open');
+  button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  const icon = button.querySelector('.at-menu-icon');
+  if (icon) icon.textContent = isOpen ? '×' : '☰';
+}
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('header.mobile-menu-open nav a');
+  if (!link) return;
+  const header = link.closest('header');
+  const button = header && header.querySelector('.at-mobile-menu-toggle');
+  if (button) toggleMobileMenu(button);
+});
+document.addEventListener('keydown', function(event) {
+  if (event.key !== 'Escape') return;
+  document.querySelectorAll('header.mobile-menu-open .at-mobile-menu-toggle').forEach(toggleMobileMenu);
+});
+</script>
+
 </body></html>
